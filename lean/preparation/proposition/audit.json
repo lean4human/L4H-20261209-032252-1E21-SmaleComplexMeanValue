@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Degree two is included and gives the ratio 1/2. The degree restriction implies a nonconstant derivative. Criticality at w and its absence at z imply w ≠ z.",
+      "clause": "polynomial-degree",
+      "conclusion": "The quantified source polynomial is exactly p.",
+      "definitions": "Polynomial ℂ has complex coefficients. At degree at least two, natDegree is the ordinary degree.",
+      "dependencies": "Lean 4.35.0 with Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679, ordinary polynomial differentiation and the usual complex norm.",
+      "hypotheses": "No restriction on root multiplicities, upper degree or leading coefficient beyond the stated degree.",
+      "nonvacuity": "The complex derivative polynomial has a zero since its degree is n−1 ≥ 1. Its finitely many roots form a nonempty critical set. Noncritical base points also exist.",
+      "quantifiers": "Every complex polynomial of actual degree at least two is quantified.",
+      "scope_and_credit": "The registration records the scalar constant-one conjecture as posed. The same source displays a stronger degree-dependent upper bound and gives the equivalent normalized M₀ = 1 formulation. The pointwise equality printed in Conjecture 1.4 has the cubic counterexample P(t) = t(t−1)². Steve Smale posed the conjecture and proved the bound 4 in 1981. Krishna attributes it to Smale in Conjecture 1.3 and cites Smale's 1981 paper as reference [31]. Adamczewski and Colbrook describe the later disproof and its formal construction in arXiv:2610.36158v1, §§1.3, 1.5 and Appendix A.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Degree two is included and gives the ratio 1/2. The degree restriction implies a nonconstant derivative. Criticality at w and its absence at z imply w ≠ z.",
+      "clause": "noncritical-point",
+      "conclusion": "That derivative is the reference slope.",
+      "definitions": "Polynomial.derivative is the formal derivative and eval evaluates it at z.",
+      "dependencies": "Lean 4.35.0 with Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679, ordinary polynomial differentiation and the usual complex norm.",
+      "hypotheses": "The evaluated derivative is nonzero.",
+      "nonvacuity": "The complex derivative polynomial has a zero since its degree is n−1 ≥ 1. Its finitely many roots form a nonempty critical set. Noncritical base points also exist.",
+      "quantifiers": "The source ranges over each z for each polynomial.",
+      "scope_and_credit": "The registration records the scalar constant-one conjecture as posed. The same source displays a stronger degree-dependent upper bound and gives the equivalent normalized M₀ = 1 formulation. The pointwise equality printed in Conjecture 1.4 has the cubic counterexample P(t) = t(t−1)². Steve Smale posed the conjecture and proved the bound 4 in 1981. Krishna attributes it to Smale in Conjecture 1.3 and cites Smale's 1981 paper as reference [31]. Adamczewski and Colbrook describe the later disproof and its formal construction in arXiv:2610.36158v1, §§1.3, 1.5 and Appendix A.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Degree two is included and gives the ratio 1/2. The degree restriction implies a nonconstant derivative. Criticality at w and its absence at z imply w ≠ z.",
+      "clause": "critical-witness",
+      "conclusion": "Existence of a witness attaining the inequality is equivalent to the minimum satisfying it.",
+      "definitions": "A critical point is a zero of the evaluated formal derivative.",
+      "dependencies": "Lean 4.35.0 with Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679, ordinary polynomial differentiation and the usual complex norm.",
+      "hypotheses": "Distinctness from z follows from the two derivative conditions.",
+      "nonvacuity": "The complex derivative polynomial has a zero since its degree is n−1 ≥ 1. Its finitely many roots form a nonempty critical set. Noncritical base points also exist.",
+      "quantifiers": "The critical point can depend on p and z. The source minimum is taken over their nonempty finite critical set.",
+      "scope_and_credit": "The registration records the scalar constant-one conjecture as posed. The same source displays a stronger degree-dependent upper bound and gives the equivalent normalized M₀ = 1 formulation. The pointwise equality printed in Conjecture 1.4 has the cubic counterexample P(t) = t(t−1)². Steve Smale posed the conjecture and proved the bound 4 in 1981. Krishna attributes it to Smale in Conjecture 1.3 and cites Smale's 1981 paper as reference [31]. Adamczewski and Colbrook describe the later disproof and its formal construction in arXiv:2610.36158v1, §§1.3, 1.5 and Appendix A.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Degree two is included and gives the ratio 1/2. The degree restriction implies a nonconstant derivative. Criticality at w and its absence at z imply w ≠ z.",
+      "clause": "upper-bound-one",
+      "conclusion": "The source bound is the first inequality of Conjecture 1.3. Multiplication by one is implicit in Lean.",
+      "definitions": "The quotient is complex division. Its norm is the complex modulus.",
+      "dependencies": "Lean 4.35.0 with Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679, ordinary polynomial differentiation and the usual complex norm.",
+      "hypotheses": "The denominator is nonzero by the witness distinctness clause.",
+      "nonvacuity": "The complex derivative polynomial has a zero since its degree is n−1 ≥ 1. Its finitely many roots form a nonempty critical set. Noncritical base points also exist.",
+      "quantifiers": "One critical witness is sufficient for the constant-one upper bound.",
+      "scope_and_credit": "The registration records the scalar constant-one conjecture as posed. The same source displays a stronger degree-dependent upper bound and gives the equivalent normalized M₀ = 1 formulation. The pointwise equality printed in Conjecture 1.4 has the cubic counterexample P(t) = t(t−1)². Steve Smale posed the conjecture and proved the bound 4 in 1981. Krishna attributes it to Smale in Conjecture 1.3 and cites Smale's 1981 paper as reference [31]. Adamczewski and Colbrook describe the later disproof and its formal construction in arXiv:2610.36158v1, §§1.3, 1.5 and Appendix A.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "bb9e460577f794994946f74cc674ab516b28d05c7c99babca4f4fc23dbbdd19b",
+  "repository": "lean4human/L4H-20261209-032252-1E21-SmaleComplexMeanValue",
+  "reviewer_operation": "site-review-S8rGt1rjK3S0_oDOFv43AjeMYr-C-s7EevSbeEi9_-s",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Krishna, arXiv:2206.08154v1, Conjecture 1.3, p. 2, first displayed inequality fixes the degree range, noncritical base point, critical set, quotient and constant 1. Its minimum is equivalent to the existence of a witness. The bilingual publication request agrees with the frozen manuscript and target. The original source posed this as a conjecture. The later disproof concerns this exact constant-one claim.",
+  "source_digest": "3925dbc3b090003b0d0355590735499941eae9389a4137fd4983197532b940df",
+  "target_id": "proposition"
+}
