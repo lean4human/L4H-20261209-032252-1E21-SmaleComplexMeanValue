@@ -9,5 +9,33 @@
   "harness_revision": "3c7feca4c5b3db77c2eb837228d8c3240ce17095",
   "repository": "lean4human/L4H-20261209-032252-1E21-SmaleComplexMeanValue",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For every complex polynomial \\(P\\) of degree \\(n\\ge 2\\) and every \\(z\\in\\mathbb C\\) with \\(P'(z)\\ne0\\), does there exist a critical point \\(w\\in\\mathbb C\\) of \\(P\\) such that\n\\[\n\\left|\\frac{P(z)-P(w)}{z-w}\\right|\\le |P'(z)|?\n\\]",
+          "title": "Smale Mean Value Conjecture for Complex Polynomials",
+          "value": "The conjecture asks for the sharp bound uniform in degree on the least critical secant slope relative to the slope at a noncritical point. The family \\(P(t)=t-t^n\\) at \\(z=0\\) gives the ratio \\((n-1)/n\\) at every critical point, approaching \\(1\\) as the degree grows."
+        },
+        "zh": {
+          "statement": "对每个次数 \\(n\\ge 2\\) 的复多项式 \\(P\\) 和每个满足 \\(P'(z)\\ne0\\) 的 \\(z\\in\\mathbb C\\)，是否存在 \\(P\\) 的一个临界点 \\(w\\in\\mathbb C\\)，使得\n\\[\n\\left|\\frac{P(z)-P(w)}{z-w}\\right|\\le |P'(z)|?\n\\]",
+          "title": "复多项式的斯梅尔中值猜想",
+          "value": "该猜想问临界点割线斜率相对于给定非临界点导数的最小比值，是否有与次数无关的最优上界。取 \\(P(t)=t-t^n\\) 和 \\(z=0\\)，每个临界点给出的比值均为 \\((n-1)/n\\)，随次数增大趋于 \\(1\\)。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Steve Smale"
+        ],
+        "locator": "Krishna, arXiv:2206.08154v1, §1, Conjecture 1.3, p. 2, first inequality. Normalized global supremum in Conjecture 1.4, p. 3. Earliest cited source is Smale (1981), reference [31].",
+        "path": "README.md",
+        "prior_credit": "Steve Smale proved the general bound 4 in 1981, as cited in Krishna’s Theorems 1.1–1.2. Krishna’s Theorem 2.4 gives the quadratic equality with ratio 1/2 by taking A = ℂ. Krishna also cites work on further bounded degrees and special critical-point configurations.",
+        "revision": "d96167805dbf50ad77c8f9255dd427ca35c5f25c",
+        "sha256": "3925dbc3b090003b0d0355590735499941eae9389a4137fd4983197532b940df"
+      },
+      "state": "preparing",
+      "target_digest": "4e7c7152e364fcc54a143abec51e4e2f4bafd729266fbcf3997abae90ca34144"
+    }
+  }
 }
